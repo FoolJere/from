@@ -1,1 +1,25 @@
-11.md
+# 11.md
+# 总结文件
+5.10 小结/
+5.17 小结/
+6.3 小结/
+
+# 模型和数据
+LocateAnything-3B/
+dataset8_select/
+models/
+qwen3_model/
+weld_train_images/
+
+# 标注文件
+识别吊篮相关文件/
+识别堆载相关文件/
+
+# Office 文档
+*.docx
+*.xlsx
+
+# 图片
+*.png
+*.jpg
+*.jpeg
